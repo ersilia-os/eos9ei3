@@ -1,0 +1,29 @@
+{
+  "eos_id": "eos9ei3",
+  "slug": "sa-score",
+  "task": "Annotation",
+  "subtask": "Property calculation or prediction",
+  "status": "unreleased",
+  "caveat": "The score uses how often each fragment appears in about 1 million PubChem molecules (934,046 in the methods). The authors call them a training set, but never published the list.",
+  "licence_note": "No data is stored. NOASSERTION in the October record.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "endpoints": [
+    {
+      "name": "sa_score",
+      "status": "unreleased",
+      "reason_code": "not_released",
+      "reason": "Only the table of fragment scores is public, not the 1 million molecules behind it.",
+      "dataset_url": "https://doi.org/10.1186/1758-2946-1-8",
+      "evidence": "Ertl and Schuffenhauer 2009 (PMC3225829); the shipped fpscores.pkl.gz is identical to the file in RDKit (December 2026 review)",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and coverage table)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
